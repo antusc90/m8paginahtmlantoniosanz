@@ -6,31 +6,37 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    background-color: #1d1f2a; /* gris oscuro estilo GoT */
+    color: #d9c478; /* dorado suave */
+    font-family: 'MedievalSharp', cursive;
 }
 
 /* ======== ENCABEZADOS ======== */
 
 header {
+    background: linear-gradient(135deg, #1d1f2a, #3b5b8c);
+    padding: 30px;
     text-align: center;
+    border-bottom: 3px solid #d9c478;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
 }
 
-header h1,
-.page-title {
-    color: #8A0303;
-    background-color: black;
-    padding: 15px 20px;
-    border: 3px solid #8A0303;
-    display: inline-block;
-    margin: 20px auto;
-    text-align: center;
-    margin-left: 500px;
-
+header h1 {
+    font-family: 'Eagle Lake', serif;
+    font-size: 50px;
+    color: #d9c478;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 8px black;
+    margin: 0;
 }
+
 
 /* ======== NAVEGACIÓN ======== */
 nav {
     text-align: center;
     margin-top: 20px;
+    font-family: 'Eagle Lake', serif;
+    font-family: 'MedievalSharp', cursive;
 }
 
 nav a,
@@ -72,6 +78,7 @@ nav a,
 
 .box h3 {
     color: #8A0303;
+    font-family: 'MedievalSharp', cursive;
 }
 
 /* ======== ENLACES DENTRO DE CAJAS ======== */
@@ -108,16 +115,143 @@ footer h5 {
     border: 4px solid #8A0303;
     background: black;
     padding: 10px;
+    margin-right: 20px;   /* SEPARACIÓN RESPECTO AL MENÚ */
+    
 }
+
 
 /* Menú vertical */
 .layout-portada nav {
     display: flex;
     flex-direction: column;
-    gap: 150px;
+    gap: 65px;
+    align-items: center; 
 }
 
 .layout-portada nav a {
     width: 100%;
     text-align: center;
+}
+/* ======== EFECTO SATURACIÓN ======== */
+.imagen:hover {
+    filter: saturate(180%);
+    transition: 0.4s;
+}
+
+.zoom:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+ /* ======== CARDS ======== */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px auto;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: black;
+    border: 3px solid #8A0303;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    border: 3px solid #8A0303;
+}
+
+.card h3 {
+    color: #d9c478;
+    font-family: 'Eagle Lake', serif;
+}
+
+.card p {
+    font-size: 16px;
+    margin: 10px 0 20px;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #8A0303;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: 2px solid #d9c478;
+}
+
+.card-btn:hover {
+    background-color: #d9c478;
+    color: black;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 25px rgba(255, 215, 100, 0.7);
+}
+
+.card:hover {
+    background-color: #2a2a2a;
+}
+
+.card .extra {
+    display: none;
+}
+
+.card:hover .extra {
+    display: block;
+    margin-top: 10px;
+    color: #d9c478;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #8A0303;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: 2px solid #d9c478;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #d9c478;
+    color: black;
+    transform: scale(1.08);
+}
+
+nav a {
+    padding: 12px 20px;
+    background-color: black;
+    color: #d9c478;
+    border: 2px solid #8A0303;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #8A0303;
+    color: white;
+    transform: scale(1.05);
 }
